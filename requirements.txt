@@ -1,0 +1,16 @@
+python-dotenv>=1.0.1
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-groq>=1.0.0
+langchain-community>=0.4.0
+langchain-experimental>=0.4.0
+langchain-tavily>=0.2.0
+ddgs>=8.0.0
+langgraph>=1.0.0
+langgraph-cli[inmem]>=0.4.0
+streamlit>=1.40.0
+mcp>=1.10.0,<2.0.0
+langchain-mcp-adapters>=0.1.0
+scikit-learn>=1.5.0
+pillow>=10.0.0
+pytest>=8.0.0

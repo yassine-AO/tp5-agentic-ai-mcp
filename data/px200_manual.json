@@ -1,0 +1,62 @@
+{
+  "_synthetic_notice": "Manuel synthétique PX-200 créé pour le TP EMSI (aucun manuel réel fourni).",
+  "manual_title": "Manuel Utilisateur Imprimante PX-200 (Édition Synthétique)",
+  "records": [
+    {
+      "id": "rec_01",
+      "page": 1,
+      "figure": "Fig. 1.1",
+      "section": "Mise en service et alimentation",
+      "keywords": "installation alimentation cable secteur bouton marche arret demarrage",
+      "content": "Fig. 1.1 : Vue d'ensemble de l'imprimante PX-200. Branchez le câble secteur à l'arrière de l'appareil et appuyez sur le bouton Marche/Arrêt pendant 2 secondes jusqu'à ce que le voyant d'alimentation devienne vert fixe."
+    },
+    {
+      "id": "rec_02",
+      "page": 2,
+      "figure": "Fig. 2.1",
+      "section": "Panneau de contrôle et voyants",
+      "keywords": "voyant led clignotant vert orange rouge bleu panneau controle etat",
+      "content": "Fig. 2.1 : Signification des voyants du panneau de contrôle. Vert fixe : imprimante prête. Orange clignotant : erreur papier ou bourrage papier détecté. Bleu clignotant : niveau d'encre critique ou cartouche vide. Rouge fixe : capot supérieur ouvert."
+    },
+    {
+      "id": "rec_03",
+      "page": 3,
+      "figure": "Fig. 3.1",
+      "section": "Diagnostic du pictogramme bourrage papier",
+      "keywords": "pictogramme triangle orange feuille froissee papier coincé bourrage voyant orange clignotant",
+      "content": "Fig. 3.1 : Pictogramme d'alerte bourrage papier (triangle d'avertissement orange associé à une icône de feuille pliée/froissée et un voyant orange clignotant). Ce pictogramme indique qu'une feuille est coincée dans le chemin d'entraînement du papier."
+    },
+    {
+      "id": "rec_04",
+      "page": 3,
+      "figure": "Fig. 3.2",
+      "section": "Procédure de dégagement d'un bourrage papier",
+      "keywords": "bourrage papier ouvrir capot arriere retirer feuille rouleaux bouton reprendre",
+      "content": "Fig. 3.2 : Pour résoudre un bourrage papier, mettez l'imprimante hors tension, ouvrez le capot d'accès arrière, retirez délicatement la feuille coincée dans le sens de sortie sans la déchirer, refermez le capot puis appuyez sur le bouton Reprendre."
+    },
+    {
+      "id": "rec_05",
+      "page": 4,
+      "figure": "Fig. 4.1",
+      "section": "Niveau d'encre critique et cartouches",
+      "keywords": "pictogramme goutte encre bleu clignotant niveau encre cartouche px-200-ink remplacer",
+      "content": "Fig. 4.1 : Pictogramme goutte d'encre bleue clignotante. Ce symbole indique que la cartouche d'encre est presque vide ou épuisée. Ouvrez le capot frontal et remplacez la cartouche par une cartouche officielle PX-200-INK."
+    },
+    {
+      "id": "rec_06",
+      "page": 5,
+      "figure": "Fig. 5.1",
+      "section": "Entretien des têtes d'impression",
+      "keywords": "nettoyage tetes impression qualite stries lignes blanches maintenance",
+      "content": "Fig. 5.1 : En cas de stries ou de couleurs pâles, lancez un cycle de nettoyage des têtes depuis le menu Maintenance ou en maintenant le bouton Reprendre enfoncé pendant 5 secondes."
+    },
+    {
+      "id": "rec_07",
+      "page": 6,
+      "figure": "Fig. 6.1",
+      "section": "Connexion Wi-Fi et USB",
+      "keywords": "wifi reseau sans fil usb cable configuration wps",
+      "content": "Fig. 6.1 : Pour connecter la PX-200 en Wi-Fi, maintenez le bouton Wi-Fi pendant 3 secondes jusqu'au clignotement bleu puis appuyez sur le bouton WPS de votre routeur."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "px200_rag": "./b_langgraph/rag_graph.py:graph",
+    "basic_routing": "./b_langgraph/basic_graph.py:graph"
+  },
+  "env": ".env"
+}

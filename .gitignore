@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Secrets & Environment
+.env
+.env.local
+
+# LangGraph / Streamlit / IDE
+.langgraph_api/
+.vscode/
+*.log

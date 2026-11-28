@@ -1,0 +1,26 @@
+{
+  "_synthetic_notice": "Registre de garantie synthétique pour la démonstration SAV (Part D).",
+  "devices": {
+    "PX200-0042": {
+      "model": "PX-200",
+      "customer": "Atelier Atlas SARL",
+      "purchase_date": "2025-11-15",
+      "warranty_months": 24,
+      "plan": "Garantie Constructeur Standard"
+    },
+    "PX200-0010": {
+      "model": "PX-200",
+      "customer": "Cabinet Horizon",
+      "purchase_date": "2022-03-01",
+      "warranty_months": 24,
+      "plan": "Garantie Constructeur Standard"
+    },
+    "PX200-0099": {
+      "model": "PX-200",
+      "customer": "Studio Koutoubia",
+      "purchase_date": "2026-04-10",
+      "warranty_months": 24,
+      "plan": "Garantie Étendue Pro"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_synthetic_notice": "Données synthétiques créées pour le TP EMSI (aucun actif réel fourni).",
+  "stores": {
+    "casablanca": {
+      "name": "EMSI Tech Store Casablanca",
+      "hours": "Lundi-Samedi 09h00-19h30, Dimanche fermé",
+      "phone": "+212-522-000-100"
+    },
+    "rabat": {
+      "name": "EMSI Tech Store Rabat",
+      "hours": "Lundi-Vendredi 09h00-18h30, Samedi 10h00-16h00, Dimanche fermé",
+      "phone": "+212-537-000-200"
+    },
+    "marrakech": {
+      "name": "EMSI Tech Store Marrakech",
+      "hours": "Lundi-Samedi 09h30-19h00, Dimanche fermé",
+      "phone": "+212-524-000-300"
+    }
+  },
+  "products": {
+    "PX-200": {
+      "name": "Imprimante Laser Couleur PX-200",
+      "price_mad": 2490,
+      "warranty_months": 24,
+      "stock_status": "En stock",
+      "consumable": "Cartouche PX-200-INK"
+    },
+    "PX-100": {
+      "name": "Imprimante Compacte Noir & Blanc PX-100",
+      "price_mad": 1290,
+      "warranty_months": 12,
+      "stock_status": "En stock",
+      "consumable": "Toner PX-100-TN"
+    },
+    "SC-50": {
+      "name": "Scanner Portable SC-50",
+      "price_mad": 890,
+      "warranty_months": 12,
+      "stock_status": "Rupture temporaire",
+      "consumable": "Aucun"
+    }
+  }
+}
